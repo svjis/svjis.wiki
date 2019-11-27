@@ -59,6 +59,8 @@ JAVA_HOME=C:\Program Files\Java\jdk1.8.0_191
 Stáhněte si [Apache Tomcat](http://tomcat.apache.org/) a nainstalujte. Do souboru `catalina.properties` napište heslo pro databázového uživatele web.
 
 ```
+db.server=localhost
+db.user=web
 db.password=***
 ```
 
