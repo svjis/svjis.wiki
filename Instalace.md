@@ -1,6 +1,20 @@
 # Instalace
 
-## 1. Databáze Firebird
+Instalaci systému je možné provést dvěma způsoby:
+
+* stažením Dockerfile, sestavením image a spuštěním image v docker kontejneru
+* instalací na stávající OS (Linux nebo Windows)
+
+## 1 Instalace Docker kontejneru
+
+Dle README instrukcí příslušného Dockerfile sestavte s spusťte postupně:
+
+* [Databázi Firebird](https://github.com/svjis/dockerfiles/tree/master/firebird_sql)
+* [Aplikační server Tomcat](https://github.com/svjis/dockerfiles/tree/master/tomcat)
+
+## 2 Instalace na stávající systém
+
+### 2.1 Databáze Firebird
 
 Stáhněte si z [firebird.org](https://firebirdsql.org/) databázi Firebird 2.5 a nainstalujte jí.
  
@@ -48,7 +62,7 @@ SQL>QUIT;
 
 Nyní je databáze připravená.
 
-## 2. Aplikační server Tomcat
+### 2.2 Aplikační server Tomcat
 
 Stáhněte si [java development kit](https://www.java.com/) (jdk) a nainstalujte. Nastavte si systémovou proměnou JAVA_HOME na instalaci jdk - např.
 
@@ -66,7 +80,7 @@ db.password=***
 
 Restartujte Tomcat.
 
-## 3. Kompilace, nasazení a spuštění systému
+### 2.3 Kompilace, nasazení a spuštění systému
 
 Ujistěte se, že máte nainstalovaný [Maven](https://maven.apache.org/) a [GIT](https://git-scm.com/). Stáhněte si zdrojový kód projektu.
 
