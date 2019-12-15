@@ -66,7 +66,7 @@ Zde jsou definované gloální parametry pro společenství
 | anonymous.user.id                  | Id nepřihlášeného uživatele.                                                          |
 | article.menu.default.item          | Id výchozí složky článků. (0 = žádné výchozí menu)                                    |
 | article.page.size                  | Počet článků na stránce.                                                              |
-| article.top.months                 | Maximální historie položek v boxu "Nejčtenější články".                                            |
+| article.top.months                 | Maximální historie položek v boxu "Nejčtenější články".                               |
 | article.top.size                   | Počet položek v boxu "Nejčtenější články".                                            |
 | error.report.recipient             | E-Mail příjemce reportu o chybách aplikace.                                           |
 | google.analytics.id                | Google analytics Id.                                                                  |
