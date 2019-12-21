@@ -56,6 +56,10 @@ Na stránce rolí můžete vytvářet a uproavovat práva jednotlivých rolí. V
 | redaction_mini_news        | Právo vytvářet a upravovat novinky          |
 | redaction_inquiry          | Právo vytvářet a upravovat ankety           |
 | redaction_menu             | Právo upravovat složky pro články           |
+| menu_fault_reporting       | Právo vidět menu Hlášení závad              |
+| fault_reporting_reporter   | Právo reportovat nové závady                |
+| fault_reporting_resolver   | Právo být řešitelem závad a uzavírat je     |
+| fault_reporting_comment    | Právo vkládat komentáře k závadám           |
 
 ### 2.6 Vlastnosti
 
