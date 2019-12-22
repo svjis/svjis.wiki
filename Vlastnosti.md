@@ -20,6 +20,11 @@
 * prosté hlasování podle počtu hlasujících
 * hlasování podle podílů vlastníků
 
+## Hlášení a sledování závad
+
+* umožňuje vlastníkům nahlásit závadu na domě
+* sledovat aktuální závady a jejich řešení
+
 ## Databáze vlastníků a kontaktů
 
 * každý vlastník má své "osobní nastavení" kde si udržuje aktuální kontaktní údaje
