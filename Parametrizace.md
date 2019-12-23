@@ -65,24 +65,26 @@ Na stránce rolí můžete vytvářet a uproavovat práva jednotlivých rolí. V
 
 Zde jsou definované gloální parametry pro společenství
 
-| Klíč                               | Popis                                                                                 |
-| ---------------------------------- | ------------------------------------------------------------------------------------- |
-| anonymous.user.id                  | Id nepřihlášeného uživatele.                                                          |
-| article.menu.default.item          | Id výchozí složky článků. (0 = žádné výchozí menu)                                    |
-| article.page.size                  | Počet článků na stránce.                                                              |
-| article.top.months                 | Maximální historie položek v boxu "Nejčtenější články".                               |
-| article.top.size                   | Počet položek v boxu "Nejčtenější články".                                            |
-| error.report.recipient             | E-Mail příjemce reportu o chybách aplikace.                                           |
-| google.analytics.id                | Google analytics Id.                                                                  |
-| http.meta.description              | Http meta popis. (používají vyhledávače)                                              |
-| http.meta.keywords                 | Http meta klíčová slova. (používají vyhledávače)                                      |
-| mail.login                         | Login k účtu odchozí pošty smtp.                                                      |
-| mail.password                      | Heslo k účtu odchozí pošty smtp.                                                      |
-| mail.sender                        | E-Mail, který bude uveden jako odesílající ve všech notifikacích posílaných systémem. |
-| mail.smtp                          | Server odchozí pošty smtp.                                                            |
-| mail.template.article.notification | Šablona notifikace pro upozornění na nový článek.                                     |
-| mail.template.comment.notification | Šablona notifikace pro upozornění na nový komentář pod článkem.                       |
-| mail.template.lost.password        | Šablona pro zaslání resetovaného hesla.                                               |
+| Klíč                                     | Popis                                                                                 |
+| ---------------------------------------- | ------------------------------------------------------------------------------------- |
+| anonymous.user.id                        | Id nepřihlášeného uživatele.                                                          |
+| article.menu.default.item                | Id výchozí složky článků. (0 = žádné výchozí menu)                                    |
+| article.page.size                        | Počet článků na stránce.                                                              |
+| article.top.months                       | Maximální historie položek v boxu "Nejčtenější články".                               |
+| article.top.size                         | Počet položek v boxu "Nejčtenější články".                                            |
+| error.report.recipient                   | E-Mail příjemce reportu o chybách aplikace.                                           |
+| google.analytics.id                      | Google analytics Id.                                                                  |
+| http.meta.description                    | Http meta popis. (používají vyhledávače)                                              |
+| http.meta.keywords                       | Http meta klíčová slova. (používají vyhledávače)                                      |
+| mail.login                               | Login k účtu odchozí pošty smtp.                                                      |
+| mail.password                            | Heslo k účtu odchozí pošty smtp.                                                      |
+| mail.sender                              | E-Mail, který bude uveden jako odesílající ve všech notifikacích posílaných systémem. |
+| mail.smtp                                | Server odchozí pošty smtp.                                                            |
+| mail.template.article.notification       | Šablona notifikace pro upozornění na nový článek.                                     |
+| mail.template.comment.notification       | Šablona notifikace pro upozornění na nový komentář pod článkem.                       |
+| mail.template.fault.comment.notification | Šablona notifikace pro upozornění na nový komentář pod nahlášenou závadou.            |
+| mail.template.fault.notification         | Šablona notifikace pro upozornění na novou nahlášnou závadu.                          |
+| mail.template.lost.password              | Šablona pro zaslání resetovaného hesla.                                               |
 
 ## 3. Lokalizace
 
