@@ -73,6 +73,7 @@ Zde jsou definované gloální parametry pro společenství
 | article.top.months                       | Maximální historie položek v boxu "Nejčtenější články".                               |
 | article.top.size                         | Počet položek v boxu "Nejčtenější články".                                            |
 | error.report.recipient                   | E-Mail příjemce reportu o chybách aplikace.                                           |
+| faults.page.size                         | Počet hlášení závad na stránce.                                                       |
 | google.analytics.id                      | Google analytics Id.                                                                  |
 | http.meta.description                    | Http meta popis. (používají vyhledávače)                                              |
 | http.meta.keywords                       | Http meta klíčová slova. (používají vyhledávače)                                      |
