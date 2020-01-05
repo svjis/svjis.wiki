@@ -28,7 +28,7 @@ Na stránce seznam jednotek vyplňte jednotky tak jak jsou evidované v katastru
 
 ### 2.4 Seznam uživatelů
 
-Na stránce seznam uživatelů můžete zakládat, editovat a zakazovat uživatele. Uživatele není možné smazat. Každý uživatel má přiřazenou právě jednu roli, která definuje jeho oprávnění v systému. 
+Na stránce seznam uživatelů můžete zakládat, editovat a zakazovat uživatele. Uživatele není možné smazat, pouze zakázat. Každý uživatel má přiřazenou právě jednu roli, která definuje jeho oprávnění v systému. 
 
 #### 2.4.1 Anonymní uživatel
 
