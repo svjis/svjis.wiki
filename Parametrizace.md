@@ -83,6 +83,7 @@ Zde jsou definované gloální parametry pro společenství
 | mail.smtp                                | Server odchozí pošty smtp.                                                            |
 | mail.template.article.notification       | Šablona notifikace pro upozornění na nový článek.                                     |
 | mail.template.comment.notification       | Šablona notifikace pro upozornění na nový komentář pod článkem.                       |
+| mail.template.fault.assigned             | Šablona notifikace pro upozornění na přiřazení tiketu řešiteli.                       |
 | mail.template.fault.comment.notification | Šablona notifikace pro upozornění na nový komentář pod nahlášenou závadou.            |
 | mail.template.fault.notification         | Šablona notifikace pro upozornění na novou nahlášnou závadu.                          |
 | mail.template.lost.password              | Šablona pro zaslání resetovaného hesla.                                               |
