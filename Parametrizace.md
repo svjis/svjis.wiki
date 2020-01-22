@@ -51,6 +51,7 @@ Na stránce rolí můžete vytvářet a uproavovat práva jednotlivých rolí. V
 | menu_contact               | Právo vidět menu Kontakt                    |
 | can_insert_article_comment | Právo psát komentáře pod článkem            |
 | can_vote_inquiry           | Právo hlasovat v anketách                   |
+| can_write_html             | Používat html tagy                          |
 | redaction_articles         | Právo vytvářet a upravovat své články       |
 | redaction_articles_all     | Právo vytvářet a upravovat všechny články   |
 | redaction_mini_news        | Právo vytvářet a upravovat novinky          |
