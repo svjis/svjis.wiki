@@ -90,6 +90,7 @@ Zde jsou definované gloální parametry pro společenství
 | mail.template.fault.notification         | Šablona notifikace pro upozornění na novou nahlášnou závadu.                          |
 | mail.template.fault.reopened             | Šablona notifikace pro upozornění na znovu otevření tiketu.                           |
 | mail.template.lost.password              | Šablona pro zaslání resetovaného hesla.                                               |
+| permanent.login.hours                    | Maximální doba trvání přihlášení v hodinách.                                          |
 
 ## 3. Lokalizace
 
