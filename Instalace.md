@@ -7,10 +7,7 @@ Instalaci systému je možné provést dvěma způsoby:
 
 ## 1 Instalace Docker kontejneru
 
-Dle README instrukcí příslušného Dockerfile sestavte s spusťte postupně:
-
-* [Databázi Firebird](https://github.com/svjis/dockerfiles/tree/master/firebird_sql)
-* [Aplikační server Tomcat](https://github.com/svjis/dockerfiles/tree/master/tomcat)
+Postupujte dle README v adresáři [docker-compose](https://github.com/svjis/dockerfiles/tree/master/docker-compose).
 
 ## 2 Instalace na stávající systém
 
