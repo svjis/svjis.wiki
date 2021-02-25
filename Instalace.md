@@ -2,7 +2,7 @@
 
 Instalaci systému je možné provést dvěma způsoby:
 
-* stažením Dockerfile, sestavením image a spuštěním image v docker kontejneru
+* nejrychlejším způsobem zprovoznění je spuštění docker-compose a spuštění aplikace v docker kontejneru
 * instalací na stávající OS (Linux nebo Windows)
 
 ## 1 Instalace Docker kontejneru
