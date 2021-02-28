@@ -7,7 +7,7 @@ Instalaci systému je možné provést dvěma způsoby:
 
 ## 1 Instalace Docker kontejneru
 
-Postupujte dle README v adresáři [docker-compose](https://github.com/svjis/dockerfiles/tree/master/docker-compose).
+Postupujte dle README v adresáři [docker-compose](https://github.com/svjis/svjis-docker/tree/master/docker-compose).
 
 ## 2 Instalace na stávající systém
 
